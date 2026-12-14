@@ -26,7 +26,7 @@ const FinancialTracker = () => {
     income: ['Salary', 'Freelance', 'Investment', 'Bonus', 'Sharemarket', 'Other Income'],
     expense: ['Groceries', 'Utilities', 'Transportation', 'Dining', 'Entertainment', 'Healthcare', 'Other Expense'],
     loan: ['Car Loan', 'Mortgage', 'Personal Loan', 'Student Loan', 'Credit Card', 'Other Loan'],
-    miscellaneous: ['Gifts', 'Charity', 'Emergency', 'Other Miscellaneous'],
+    miscellaneous: ['Gifts', 'Charity', 'Emergency', 'cafe', 'Other Miscellaneous'],
   };
 
   const typeColors = {
