@@ -977,7 +977,7 @@ const FinancialTracker = () => {
                       {transaction.type === 'income' && '📈'}
                       {transaction.type === 'expense' && '📉'}
                       {transaction.type === 'loan' && '🏦'}
-                      {transaction.type === 'miscellaneous' && '🎁'}
+                      {transaction.type === 'miscellaneous' && ''}
                     </div>
 
                     <div className="transaction-details">
@@ -1181,7 +1181,7 @@ const FinancialTracker = () => {
                     {transaction.type === 'income' && '📈'}
                     {transaction.type === 'expense' && '📉'}
                     {transaction.type === 'loan' && '🏦'}
-                    {transaction.type === 'miscellaneous' && '🎁'}
+                    {transaction.type === 'miscellaneous' && ''}
                   </div>
 
                   <div className="transaction-details">
